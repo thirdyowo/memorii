@@ -16,6 +16,7 @@
     "dexie-react-hooks": "1.1.7",
     "framer-motion": "^12.23.12",
     "lucide-react": "1.91.0",
+    "qrcode.react": "^4.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-router-dom": "6.30.6",
